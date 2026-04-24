@@ -1,0 +1,1 @@
+# Aquí puedes definir funciones que usarás con Depends() en los routers.
